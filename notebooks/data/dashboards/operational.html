@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FireCast · Операционный дашборд</title>
+<style>
+* {box-sizing:border-box} body {font:16px/1.5 system-ui,sans-serif;
+color:#182a36;background:#f4f6f7;margin:0}
+main {max-width:1080px;padding:32px 20px;margin:auto}
+h1 {font-size:clamp(28px,5vw,46px);margin:0} h2 {font-size:18px}
+header p {color:#435760;max-width:76ch} section {margin-top:24px}
+.cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:14px}
+.card,section.panel {background:#fff;border:1px solid #d5dfe2;border-radius:12px;padding:18px}
+.card h2 {margin:0 0 7px} .card strong {font-size:24px}
+.card p {margin-bottom:0;color:#435760} .warning {border-left:5px solid #bd5a13}
+.ok {border-left:5px solid #21776b}
+img {width:100%;height:auto} .table-wrap {overflow-x:auto}
+table {border-collapse:collapse;width:100%;text-align:left}
+caption {text-align:left;font-weight:650;font-size:18px;margin:12px 0}
+td,th {padding:9px 10px;border-bottom:1px solid #dce5e7;vertical-align:top}
+th {background:#edf3f4} summary,label {font-weight:650} select {padding:5px}
+time {white-space:nowrap} code {overflow-wrap:anywhere}
+</style></head>
+<body><main><header><h1>FireCast · Операционный дашборд</h1><p>Покрытие архивов, состояние загрузок и пригодность результатов исторической проверки за 2020 год.</p></header>
+<section class="cards"><article class="card ok"><h2>Готовы ли входные данные за 2020 год?</h2><strong>Календарь покрыт</strong><p>Для оценки нужны суточные пожары и погодные показатели за один период.</p></article><article class="card ok"><h2>Можно ли использовать проверку модели?</h2><strong>Оценка доступна</strong><p>Результаты рассчитаны на текущей витрине.</p></article><article class="card "><h2>Нужно ли повторить загрузку?</h2><strong>0 нерешённых ошибок</strong><p>Незавершённых ошибок загрузки исторических данных в журнале нет.</p></article></section><section class="panel"><div class="table-wrap"><table><caption>В каком архиве за 2020 год не хватает данных?</caption><thead><tr><th scope="col">Источник</th><th scope="col">Последняя пригодная дата</th><th scope="col">Пригодные дни</th><th scope="col">Действие</th></tr></thead><tbody><tr><td>FPA FOD · пожары</td><td>2020-12-31</td><td>366 из 366</td><td>Продолжить оценку</td></tr><tr><td>Open-Meteo · погода</td><td>2020-12-31</td><td>366 из 366</td><td>Продолжить оценку</td></tr></tbody></table></div><p>Для погоды пригодной считается дата с покрытием сетки по температуре и заполненными суточными погодными показателями.</p></section><section class="panel"><div class="table-wrap"><table><caption>Хватает ли дат для оценки?</caption><thead><tr><th scope="col">Период</th><th scope="col">Даты</th><th scope="col">Включено</th><th scope="col">Исключено</th></tr></thead><tbody><tr><td>Обучение</td><td>2020-01-01 — 2020-07-31</td><td>199</td><td>14</td></tr><tr><td>Валидация</td><td>2020-08-01 — 2020-09-30</td><td>61</td><td>0</td></tr><tr><td>Тест</td><td>2020-10-01 — 2020-12-31</td><td>92</td><td>0</td></tr></tbody></table></div><p>Первые даты с неполной историей лагов и даты с пропусками в цели или признаках исключены.</p></section>
+</main></body></html>

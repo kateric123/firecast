@@ -1,0 +1,12 @@
+﻿check,field,count
+missing,temperature_c,0
+missing,humidity_pct,0
+missing,precipitation_mm,0
+missing,wind_speed_ms,0
+missing,wind_gust_ms,0
+missing,valid_at_utc,0
+missing,point_id,0
+missing,latitude,0
+missing,longitude,0
+missing,source,0
+duplicate_key,"point_id, valid_at_utc",0

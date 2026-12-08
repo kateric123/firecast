@@ -1,0 +1,15 @@
+﻿check,field,count
+missing,date,0
+missing,fire_count,0
+missing,month,0
+missing,day_of_week,0
+missing,fire_count_lag1,1
+missing,fire_count_lag7,7
+missing,fire_count_lag14,14
+missing,rolling_mean_7,7
+missing,rolling_mean_14,14
+missing,temperature_lag1,1
+missing,humidity_min_lag1,1
+missing,wind_gust_lag1,1
+missing,precipitation_prev5_mm,5
+duplicate_key,date,0

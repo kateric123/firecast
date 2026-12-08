@@ -1,0 +1,29 @@
+{
+  "selected_model": "boosting",
+  "high_activity_threshold": 42,
+  "coverage": {
+    "train": {
+      "start": "2020-01-01",
+      "end": "2020-07-31",
+      "calendar_days": 213,
+      "usable_days": 199
+    },
+    "validation": {
+      "start": "2020-08-01",
+      "end": "2020-09-30",
+      "calendar_days": 61,
+      "usable_days": 61
+    },
+    "test": {
+      "start": "2020-10-01",
+      "end": "2020-12-31",
+      "calendar_days": 92,
+      "usable_days": 92
+    }
+  },
+  "hashes": {
+    "features/model_data.csv": "3b9f901acc486796301706b454e6ed095d8024563fa5cf7c70a921e5f688a18d",
+    "predictions/backtest.csv": "053d251cfc631936f23f525458852104e8262a44cab1b6bd9ab514e26d6b5909",
+    "quality/model_metrics.csv": "5f730c4b1f9942b33a2e7c663ca9607bf21bf0e1835214f8f73e439d58ff7262"
+  }
+}

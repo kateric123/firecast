@@ -1,0 +1,5 @@
+﻿check,field,count
+missing,FOD_ID,0
+missing,DISCOVERY_DATE,0
+missing,STATE,0
+duplicate_key,FOD_ID,0

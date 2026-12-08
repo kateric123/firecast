@@ -1,0 +1,13 @@
+﻿check,field,count
+missing,date,0
+missing,fire_count,0
+missing,temperature_mean_c,0
+missing,temperature_max_c,0
+missing,humidity_min_pct,0
+missing,wind_speed_mean_ms,0
+missing,wind_gust_max_ms,0
+missing,precipitation_mean_mm,0
+missing,weather_points_count,0
+missing,expected_points,0
+missing,source,0
+duplicate_key,date,0
